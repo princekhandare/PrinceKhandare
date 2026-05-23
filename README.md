@@ -1,16 +1,49 @@
-## Hi there 👋
+ # Hi, I'm Prince 👋
 
-<!--
-**princekhandare/PrinceKhandare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- Diploma in Engineering (IT) student
+- Interested in Python, AI, and Software Development
+- Currently learning Data Structures and Algorithms
+- Building projects to improve problem-solving and development skills
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- C
+- C++
+
+### Tools & Technologies
+- Git & GitHub
+- VS Code
+- Linux
+- Flask
+- MySQL
+
+---
+
+## 📌 Current Focus
+- DSA in C
+- Python projects
+- AI chatbot development
+- Open-source learning
+
+---
+
+## 📂 Projects
+- AI Chatbot
+- Python Automation Scripts
+- Mini DSA Programs
+
+---
+
+## 📫 Reach Me
+- Email:princekhandare660@gmail.com
+
+
+---
+
+## ⚡ Fun Fact
+I like solving problems and building useful things with code.
