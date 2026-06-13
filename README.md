@@ -41,6 +41,9 @@
 
 ## 📫 Reach Me
 - Email:princekhandare660@gmail.com
+- linkedin:www.linkedin.com/in/prince-khandare
+
+
 
 
 ---
